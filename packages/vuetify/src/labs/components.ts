@@ -1,3 +1,5 @@
 export * from './VCommandPalette'
 export * from './VDateRangePicker'
 export * from './VMaskInput'
+export * from './VSortGroup'
+export * from './VSplitter'
